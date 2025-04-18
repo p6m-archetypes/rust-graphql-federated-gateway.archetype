@@ -18,4 +18,4 @@ jobs:
       target-env: prd
       tag: ${{'{'}}{ inputs.tag }}
     secrets:
-      TOKEN: ${{'{'}}{ secrets.UPDATE_MANIFEST_TOKEN }}
+      TOKEN: ${{'{'}}{ secrets.P6M_UPDATE_MANIFEST_TOKEN }}

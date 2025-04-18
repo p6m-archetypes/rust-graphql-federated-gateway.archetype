@@ -15,10 +15,10 @@ jobs:
   build_and_deploy:
     uses: p6m-dev/github-actions/.github/workflows/build-deploy-federated-gateway.yaml@main
     secrets:
-      SUBGRAPH_PULL_TOKEN: ${{'{'}}{ secrets.SUBGRAPH_PULL_TOKEN }}
-      REPOSITORY_PUSH_TOKEN: ${{'{'}}{ secrets.UPDATE_MANIFEST_TOKEN }}
-      ARTIFACTORY_USERNAME: ${{'{'}}{ secrets.ARTIFACTORY_USERNAME }}
-      ARTIFACTORY_IDENTITY_TOKEN: ${{'{'}}{ secrets.ARTIFACTORY_IDENTITY_TOKEN }}
-      UPDATE_MANIFEST_TOKEN: ${{'{'}}{ secrets.UPDATE_MANIFEST_TOKEN }}
+      SUBGRAPH_PULL_TOKEN: ${{'{'}}{ secrets.P6M_SUBGRAPH_PULL_TOKEN }}
+      REPOSITORY_PUSH_TOKEN: ${{'{'}}{ secrets.P6M_UPDATE_MANIFEST_TOKEN }}
+      ARTIFACTORY_USERNAME: ${{'{'}}{ secrets.P6M_ARTIFACTORY_USERNAME }}
+      ARTIFACTORY_IDENTITY_TOKEN: ${{'{'}}{ secrets.P6M_ARTIFACTORY_IDENTITY_TOKEN }}
+      UPDATE_MANIFEST_TOKEN: ${{'{'}}{ secrets.P6M_UPDATE_MANIFEST_TOKEN }}
     with:
-      ARTIFACTORY_REGISTRY: ${{'{'}}{ vars.ARTIFACTORY_HOSTNAME }}
+      ARTIFACTORY_REGISTRY: ${{'{'}}{ vars.P6M_ARTIFACTORY_HOSTNAME }}
